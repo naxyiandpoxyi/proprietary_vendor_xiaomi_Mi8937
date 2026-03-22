@@ -984,3 +984,7 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.uceservice-V2.0-java \
     hvdcp_opti \
     sensors.qti
+
+PRODUCT_PROPERTY_OVERRIDES += \
+    ro.board.first_api_level=23 \
+    ro.vendor.build.security_patch=2099-12-31
